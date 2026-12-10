@@ -1,0 +1,6 @@
+{
+  "name": "Monid Claw",
+  "description": "Autonomous AI agent console powered by Groq gpt-oss-120b and Monid pay-per-call tool discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
